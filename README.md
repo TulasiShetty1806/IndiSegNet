@@ -149,21 +149,6 @@ Upload a road-scene image to view:
 
 The application can perform inference without downloading the complete IDD dataset.
 
-## Future Scope
-
-- Improve segmentation accuracy through further model training.
-- Explore additional feature extraction and refinement techniques.
-- Experiment with larger training datasets.
-- Improve performance under challenging road and weather conditions.
-- Explore deployment for real-world road-scene understanding.
-
----
-
 **Project:** IndiSegNet – Indian Road Scene Segmentation  
 **Domain:** Deep Learning / Computer Vision  
-**Task:** Semantic Image Segmentation
----
-
-**Project:** IndiSegNet – Indian Road Scene Segmentation  
-**Model:** IndiSegnet_Model – Final Selected Checkpoint(party 2)
 **Task:** Semantic Image Segmentation
