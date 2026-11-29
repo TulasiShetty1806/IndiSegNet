@@ -115,8 +115,7 @@ https://pytorch.org/get-started/locally/
 
 The trained model checkpoint is distributed separately from the source code.
 
-1. Open the repository's GitHub Releases section.
-2. Download the final model checkpoint.
+1. Download the final model checkpoint (v1.0) (https://github.com/TulasiShetty1806/IndiSegNet/releases/tag/v1.0).
 3. Create a folder named `checkpoints` in the project root.
 4. Place the downloaded checkpoint inside that folder.
 
