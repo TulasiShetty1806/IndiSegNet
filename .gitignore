@@ -1,0 +1,39 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# IDD dataset and downloaded archives
+data/idd/
+data/IDD_Segmentation/
+data/**/*.tar.gz
+data/**/*.zip
+
+# Model checkpoints (stored separately)
+checkpoints/
+*.pt
+*.pth
+
+# Training outputs and temporary results
+outputs/
+runs/
+*.log
+
+# Colab transfer and third-party repository
+colab_transfer/
+AutoNUE-public-code/
+
+# Large project archives
+*.zip
