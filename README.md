@@ -172,14 +172,6 @@ Upload a road-scene image to view:
 
 The IDD dataset is not needed to run the application.
 
-## 10. Limitations
-
-- The model is trained on a limited subset of the IDD dataset.
-- Validation metrics are not independent test-set metrics.
-- MSCF and EFR are approximated implementations rather than verified exact reproductions of the research paper.
-- Robustness tests use controlled synthetic transformations.
-- Inference speed depends on the hardware being used.
-
 ## 11. Technologies Used
 
 - Python
