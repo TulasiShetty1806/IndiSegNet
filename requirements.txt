@@ -6,3 +6,4 @@ opencv-python
 streamlit
 matplotlib
 tqdm
+onnxruntime
